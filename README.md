@@ -28,11 +28,26 @@
   <img src="https://skillicons.dev/icons?i=git,github,aws,linux,vscode" height="60" alt="Git, GitHub, AWS, Linux e VS Code"/>
 </p>
 
-📜 Certificados
-<div align="center">Linux Unhatched — Cisco Networking Academy
-<img src="images/certificados/linux-unhatched.png" alt="Certificado Linux Unhatched" width="700"/>Implantação de Rede Wireless — SENAI Paulo Skaf
-<img src="images/certificados/implantacao-rede-wireless.png" alt="Certificado Implantação de Rede Wireless" width="700"/>Competência Transversal — Segurança no Trabalho — SENAI Paulo Skaf
-<img src="images/certificados/seguranca-no-trabalho.png" alt="Certificado Segurança no Trabalho" width="700"/>Ética na Inteligência Artificial — SENAI Paulo Skaf
-<img src="images/certificados/etica-inteligencia-artificial.png" alt="Certificado Ética na Inteligência Artificial" width="700"/>Fundamentos e Ações da Economia Circular — SENAI Paulo Skaf
-<img src="images/certificados/economia-circular.png" alt="Certificado Fundamentos e Ações da Economia Circular" width="700"/></div>
+
+## 📜 Certificados
+
+<div align="center">
+
+### Linux Unhatched — Cisco Networking Academy
+<img src="./images/certificados/linux-unhatched.png" width="700" alt="Certificado Linux Unhatched"/>
+
+### Implantação de Rede Wireless — SENAI
+<img src="./images/certificados/implantacao-rede-wireless.png" width="700" alt="Certificado de Rede Wireless"/>
+
+### Segurança no Trabalho — SENAI
+<img src="./images/certificados/seguranca-no-trabalho.png" width="700" alt="Certificado de Segurança no Trabalho"/>
+
+### Ética na Inteligência Artificial — SENAI
+<img src="./images/certificados/etica-inteligencia-artificial.png" width="700" alt="Certificado de Ética na IA"/>
+
+### Fundamentos e Ações da Economia Circular — SENAI
+<img src="./images/certificados/economia-circular.png" width="700" alt="Certificado de Economia Circular"/>
+
+</div>
+
 
