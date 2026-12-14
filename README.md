@@ -36,18 +36,6 @@
 ### Linux Unhatched — Cisco Networking Academy
 <img src="./images/certificados/linux-unhatched.png" width="700" alt="Certificado Linux Unhatched"/>
 
-### Implantação de Rede Wireless — SENAI
-<img src="./images/certificados/implantacao-rede-wireless.png" width="700" alt="Certificado de Rede Wireless"/>
-
-### Segurança no Trabalho — SENAI
-<img src="./images/certificados/seguranca-no-trabalho.png" width="700" alt="Certificado de Segurança no Trabalho"/>
-
-### Ética na Inteligência Artificial — SENAI
-<img src="./images/certificados/etica-inteligencia-artificial.png" width="700" alt="Certificado de Ética na IA"/>
-
-### Fundamentos e Ações da Economia Circular — SENAI
-<img src="./images/certificados/economia-circular.png" width="700" alt="Certificado de Economia Circular"/>
-
 </div>
 
 
