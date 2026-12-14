@@ -1,8 +1,8 @@
 # Olá! Eu sou o Mateus 👋
 
-\<div align="center">
+Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=13ACF7&center=true&vCenter=true&width=700&lines=Estudante+de+Desenvolvimento+de+Sistemas;Sempre+aprendendo+e+evoluindo;Tecnologia+%7C+Programa%C3%A7%C3%A3o+%7C+Redes](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=13ACF7\&center=true\&vCenter=true\&width=700\&lines=Estudante+de+Desenvolvimento+de+Sistemas;Sempre+aprendendo+e+evoluindo;Tecnologia+%7C+Programa%C3%A7%C3%A3o+%7C+Redes)" alt="Apresentação animada" />
+Sempre aprendendo, evoluindo e transformando ideias em projetos.
 
 \</div>
 
