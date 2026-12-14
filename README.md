@@ -36,13 +36,11 @@
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,aws](https://skillicons.dev/icons?i=git,github,vscode,linux,aws)" height="55" alt="Git, GitHub, VS Code, Linux e AWS"/> \</p>
 
-## 📜 Certificados
-
-| Certificado                                     | Instituição                    | Carga horária |
-| ----------------------------------------------- | ------------------------------ | ------------: |
-| Linux Unhatched                                 | Cisco Networking Academy / NDG |             — |
-| Implantação de Rede Wireless                    | SENAI Paulo Skaf               |      32 horas |
-| Competência Transversal — Segurança no Trabalho | SENAI Paulo Skaf               |      14 horas |
-| Ética na Inteligência Artificial                | SENAI Paulo Skaf               |       4 horas |
-| Fundamentos e Ações da Economia Circular        | SENAI Paulo Skaf               |       4 horas |
+📜 Certificados
+<div align="center">Linux Unhatched — Cisco Networking Academy
+<img src="images/certificados/linux-unhatched.png" alt="Certificado Linux Unhatched" width="700"/>Implantação de Rede Wireless — SENAI Paulo Skaf
+<img src="images/certificados/implantacao-rede-wireless.png" alt="Certificado Implantação de Rede Wireless" width="700"/>Competência Transversal — Segurança no Trabalho — SENAI Paulo Skaf
+<img src="images/certificados/seguranca-no-trabalho.png" alt="Certificado Segurança no Trabalho" width="700"/>Ética na Inteligência Artificial — SENAI Paulo Skaf
+<img src="images/certificados/etica-inteligencia-artificial.png" alt="Certificado Ética na Inteligência Artificial" width="700"/>Fundamentos e Ações da Economia Circular — SENAI Paulo Skaf
+<img src="images/certificados/economia-circular.png" alt="Certificado Fundamentos e Ações da Economia Circular" width="700"/></div>
 
