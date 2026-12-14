@@ -46,16 +46,3 @@
 | Ética na Inteligência Artificial                | SENAI Paulo Skaf               |       4 horas |
 | Fundamentos e Ações da Economia Circular        | SENAI Paulo Skaf               |       4 horas |
 
-## 📈 Minha jornada
-
-Estou em constante aprendizado, buscando ampliar meus conhecimentos em desenvolvimento de sistemas, programação e tecnologia. Meu objetivo é colocar o que aprendo em prática por meio de projetos e experiências.
-
-## 🐍 Contribuições
-
-\<div align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)" alt="Animação da grade de contribuições do GitHub"/>
-\</div>
-
-\<div align="center">
-&#x20; Obrigado por visitar meu perfil! 🚀
-\</div>
