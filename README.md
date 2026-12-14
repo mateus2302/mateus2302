@@ -28,14 +28,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,aws,linux,vscode" height="60" alt="Git, GitHub, AWS, Linux e VS Code"/>
 </p>
 
-### 💻 Linguagens
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" height="55" alt="C++"/> \</p>
-
-### ⚙️ DevOps & Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,aws](https://skillicons.dev/icons?i=git,github,vscode,linux,aws)" height="55" alt="Git, GitHub, VS Code, Linux e AWS"/> \</p>
-
 📜 Certificados
 <div align="center">Linux Unhatched — Cisco Networking Academy
 <img src="images/certificados/linux-unhatched.png" alt="Certificado Linux Unhatched" width="700"/>Implantação de Rede Wireless — SENAI Paulo Skaf
