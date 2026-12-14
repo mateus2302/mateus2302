@@ -4,7 +4,7 @@
 
 <h1 align="center">Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes</h1>
 
-*Sempre aprendendo, evoluindo e transformando ideias em projetos.*
+<h1 align="center">Sempre aprendendo, evoluindo e transformando ideias em projetos.</h1>
 
 \</div>
 
