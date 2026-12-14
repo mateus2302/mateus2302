@@ -16,6 +16,18 @@
 
 ## 🛠️ Tech Stack
 
+### 💻 Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp" height="60" alt="C++"/>
+</p>
+
+### ☁️ DevOps & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,aws,linux,vscode" height="60" alt="Git, GitHub, AWS, Linux e VS Code"/>
+</p>
+
 ### 💻 Linguagens
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" height="55" alt="C++"/> \</p>
