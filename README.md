@@ -36,7 +36,7 @@
 
 ### Linux Unhatched — Cisco Networking Academy
 
-<img src="./images/certificados/linux-unhatched.png" alt="Certificado Linux Unhatched" width="700"/>
+<img src="./images/certificados/linux-unhatched.png" alt="Certificado Linux Unhatched" width="400"/>
 
 </div>
 
