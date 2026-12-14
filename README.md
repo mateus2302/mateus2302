@@ -2,7 +2,7 @@
 
 
 
-<h1 align="center">**Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes**</h1>
+<h1 align="center">Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes</h1>
 
 *Sempre aprendendo, evoluindo e transformando ideias em projetos.*
 
