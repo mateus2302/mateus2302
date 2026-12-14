@@ -1,8 +1,8 @@
-# Olá! Seja bem-vindo(a) ao meu perfil 👋
-
 <h1 align="center">Olá! Seja bem-vindo(a) ao meu perfil 👋</h1>
 
-**Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes**
+
+
+<h1 align="center">**Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes**</h1>
 
 *Sempre aprendendo, evoluindo e transformando ideias em projetos.*
 
