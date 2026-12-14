@@ -1,33 +1,32 @@
-# Olá! Eu sou o Mateus 👋
+# Olá! Seja bem-vindo(a) ao meu perfil 👋
 
-Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes
+\<div align="center">
 
-Sempre aprendendo, evoluindo e transformando ideias em projetos.
+**Estudante de Desenvolvimento de Sistemas | Tecnologia | Programação | Redes**
+
+*Sempre aprendendo, evoluindo e transformando ideias em projetos.*
 
 \</div>
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante do **Técnico em Desenvolvimento de Sistemas no SENAI Paulo Skaf**. Tenho interesse em tecnologia, programação e na criação de soluções que transformem ideias em projetos.
+- 🎓 Estudante de Técnico em Desenvolvimento de Sistemas no SENAI Paulo Skaf.
+- 💻 Tenho interesse em programação, tecnologia e infraestrutura.
+- 🚀 Busco aprimorar minhas habilidades e desenvolver novos projetos.
 
-Estou construindo minha trajetória na área de tecnologia e busco evoluir continuamente por meio dos estudos, da prática e de novos desafios.
+## 🛠️ Tech Stack
 
-- 🎓 Técnico em Desenvolvimento de Sistemas — SENAI Paulo Skaf
-- 🌱 Em constante aprendizado e desenvolvimento
-- 💡 Interesse em desenvolvimento de software, redes e novas tecnologias
-- 🚀 Meu objetivo é transformar conhecimento em projetos práticos
+### 💻 Linguagens
 
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" height="55" alt="C++"/> \</p>
 
-## 🧠 Áreas de aprendizado
+### ⚙️ DevOps & Tools
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Desenvolvimento_de_Sistemas-1572B6?style=for-the-badge](https://img.shields.io/badge/Desenvolvimento_de_Sistemas-1572B6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Redes_de_Computadores-0A66C2?style=for-the-badge](https://img.shields.io/badge/Redes_de_Computadores-0A66C2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Intelig%C3%AAncia_Artificial-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Intelig%C3%AAncia_Artificial-6A5ACD?style=for-the-badge)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,aws](https://skillicons.dev/icons?i=git,github,vscode,linux,aws)" height="55" alt="Git, GitHub, VS Code, Linux e AWS"/> \</p>
 
----
+## 📜 Certificados
 
-## 🏅 Certificados
-
-| Curso                                           | Instituição                    | Carga horária |
+| Certificado                                     | Instituição                    | Carga horária |
 | ----------------------------------------------- | ------------------------------ | ------------: |
 | Linux Unhatched                                 | Cisco Networking Academy / NDG |             — |
 | Implantação de Rede Wireless                    | SENAI Paulo Skaf               |      32 horas |
@@ -35,26 +34,16 @@ Estou construindo minha trajetória na área de tecnologia e busco evoluir conti
 | Ética na Inteligência Artificial                | SENAI Paulo Skaf               |       4 horas |
 | Fundamentos e Ações da Economia Circular        | SENAI Paulo Skaf               |       4 horas |
 
----
-
 ## 📈 Minha jornada
 
-Acredito que aprender é um processo contínuo. Cada curso, exercício e projeto é uma oportunidade de desenvolver novas habilidades, fortalecer minha base técnica e me preparar para novos desafios.
+Estou em constante aprendizado, buscando ampliar meus conhecimentos em desenvolvimento de sistemas, programação e tecnologia. Meu objetivo é colocar o que aprendo em prática por meio de projetos e experiências.
 
-Quero continuar explorando a tecnologia, colocando o conhecimento em prática e construindo projetos cada vez melhores.
-
----
-
-## 🐍 Minhas contribuições
+## 🐍 Contribuições
 
 \<div align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/mateus2302/mateus2302/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mateus2302/mateus2302/output/github-contribution-grid-snake-dark.svg)" alt="Animação das contribuições do GitHub" width="100%" />
+&#x20; \<img src="[https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)" alt="Animação da grade de contribuições do GitHub"/>
 \</div>
 
 \<div align="center">
-
-### ⭐ Obrigado por visitar meu perfil!
-
-*Em constante aprendizado, evolução e desenvolvimento.*
-
+&#x20; Obrigado por visitar meu perfil! 🚀
 \</div>
